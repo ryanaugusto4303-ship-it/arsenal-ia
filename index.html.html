@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arsenal IA – Seu painel de ferramentas de IA por apenas R$ 19,90</title>
+<meta name="description" content="Arsenal IA: um painel organizado com sites, ferramentas, comandos e templates de IA para imagem, vídeo, áudio e produtividade. Cópia vitalícia por R$ 19,90.">
+<meta property="og:title" content="Arsenal IA – Ferramentas de IA organizadas em um só painel">
+<meta property="og:description" content="Sites, ferramentas, comandos e templates de IA em 4 módulos. Apenas R$ 19,90.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070a1f">
+<style>
+:root{
+  --bg:#f4f6ff;--bg2:#e9edff;--text:#11143a;--muted:#4b5180;--card:#ffffff;--line:#d3d9f5;
+  --blue:#2f5bff;--violet:#7c4dff;--cyan:#0ea5c6;--glow:rgba(47,91,255,.18);
+  --hero:#070a1f;--hero-text:#f2f4ff;--hero-muted:#aab2e6;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#070a1f;--bg2:#0d1236;--text:#eef0ff;--muted:#a9b1e3;--card:#111847;--line:#26307a;
+  --blue:#5b84ff;--violet:#9b7bff;--cyan:#38d6f5;--glow:rgba(91,132,255,.25);color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#070a1f;--bg2:#0d1236;--text:#eef0ff;--muted:#a9b1e3;--card:#111847;--line:#26307a;
+  --blue:#5b84ff;--violet:#9b7bff;--cyan:#38d6f5;--glow:rgba(91,132,255,.25);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.02em}
+p{margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+h2{font-size:clamp(28px,4.6vw,44px);font-weight:800;max-width:20ch}
+.lead{color:var(--muted);max-width:60ch;margin-top:16px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+
+/* botão */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:18px 34px;border-radius:14px;font-weight:800;font-size:18px;letter-spacing:.01em;text-decoration:none;color:#fff;background:linear-gradient(120deg,#2f5bff,#7c4dff 55%,#c04dff);box-shadow:0 10px 34px var(--glow),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 44px rgba(124,77,255,.5),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn.pulse{animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 10px 34px var(--glow)}50%{box-shadow:0 10px 50px rgba(124,77,255,.6)}}
+
+/* hero */
+.hero{background:radial-gradient(900px 500px at 78% 10%,rgba(124,77,255,.35),transparent 60%),radial-gradient(700px 500px at 5% 90%,rgba(47,91,255,.35),transparent 60%),var(--hero);color:var(--hero-text);padding:56px 0 90px;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(130,150,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(130,150,255,.07) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(circle at 50% 40%,#000,transparent 75%);-webkit-mask-image:radial-gradient(circle at 50% 40%,#000,transparent 75%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.brand{font-weight:800;font-size:22px;display:flex;align-items:center;gap:10px;margin-bottom:40px;grid-column:1/-1}
+.dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#38d6f5,#9b7bff);box-shadow:0 0 18px #7c8cff}
+.hero h1{font-size:clamp(34px,5.6vw,58px);font-weight:800}
+.grad{background:linear-gradient(110deg,#6ee7ff,#9b7bff 55%,#e07bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{color:var(--hero-muted);font-size:19px}
+.price-line{margin-top:22px;color:var(--hero-muted);font-size:15px}
+.price-line b{color:#fff;font-size:20px}
+.hero .btn{margin-top:28px}
+
+/* painel (destaque visual) */
+.panel{border:1px solid rgba(140,160,255,.35);border-radius:22px;padding:20px;background:linear-gradient(160deg,rgba(30,40,110,.75),rgba(12,16,52,.85));box-shadow:0 30px 80px rgba(60,80,255,.35);animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.bar{display:flex;gap:7px;margin-bottom:16px}
+.bar i{width:11px;height:11px;border-radius:50%;background:#3a4590}
+.panel h3{font-size:17px;margin-bottom:14px;color:#fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{border:1px solid rgba(140,160,255,.3);border-radius:14px;padding:16px 14px;background:rgba(255,255,255,.05);font-size:15px;font-weight:600;color:#eaeeff;line-height:1.3}
+.tile span{display:block;font-size:28px;margin-bottom:6px}
+.tri{margin-top:14px;font-size:14px;color:var(--hero-muted);border-top:1px dashed rgba(140,160,255,.3);padding-top:12px}
+
+/* módulos */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(var(--glow),transparent 70%)}
+.card .ic{font-size:36px;width:64px;height:64px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(135deg,rgba(47,91,255,.18),rgba(124,77,255,.22));margin-bottom:18px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips li{list-style:none;font-size:13.5px;padding:5px 12px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.chips{padding:0;margin-bottom:0}
+.inc{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+.inc div{flex:1 1 200px;border:1px solid var(--line);background:var(--bg2);border-radius:16px;padding:16px 18px;font-weight:600;font-size:16px}
+.inc small{display:block;color:var(--muted);font-weight:400;font-size:14px;margin-top:3px}
+
+/* por que */
+.why{background:var(--bg2)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.why-grid article{padding:26px 4px 0;border-top:3px solid;border-image:linear-gradient(90deg,var(--blue),var(--violet)) 1}
+.why-grid h3{font-size:20px;margin-bottom:10px}
+.why-grid p{color:var(--muted);font-size:16px}
+
+/* oferta */
+.offer{background:radial-gradient(700px 420px at 50% 0%,rgba(124,77,255,.4),transparent 70%),var(--hero);color:var(--hero-text);text-align:center}
+.offer h2{margin:0 auto;color:#fff}
+.box{max-width:560px;margin:40px auto 0;padding:38px 30px;border-radius:26px;border:1px solid rgba(155,123,255,.6);background:linear-gradient(170deg,rgba(40,50,140,.65),rgba(14,18,60,.9));box-shadow:0 0 0 6px rgba(124,77,255,.12),0 30px 90px rgba(90,70,255,.4)}
+.box .de{color:var(--hero-muted);font-size:15px}
+.price{font-size:clamp(54px,12vw,84px);font-weight:900;letter-spacing:-.03em;margin:8px 0 2px}
+.price small{font-size:.38em;font-weight:700;margin-right:6px;vertical-align:.9em}
+.box ul{list-style:none;padding:0;margin:26px 0 30px;text-align:left}
+.box li{padding:11px 0 11px 36px;position:relative;border-top:1px solid rgba(140,160,255,.2);font-size:16.5px}
+.box li::before{content:"✓";position:absolute;left:4px;top:10px;width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#38d6f5,#9b7bff);color:#07102b;font-weight:900;font-size:13px;display:grid;place-items:center}
+.box .btn{width:100%}
+.note{margin-top:14px;font-size:14px;color:var(--hero-muted)}
+
+/* faq */
+.faq{max-width:780px;margin-top:40px}
+details{border:1px solid var(--line);background:var(--card);border-radius:16px;margin-bottom:12px;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:20px 54px 20px 22px;font-weight:700;font-size:17.5px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:22px;top:50%;translate:0 -50%;font-size:26px;color:var(--blue);transition:rotate .25s}
+details[open] summary::after{rotate:45deg}
+details p{padding:0 22px 22px;color:var(--muted)}
+
+/* final */
+.final{background:linear-gradient(135deg,#2f4bff,#7c3dff 60%,#b84dff);color:#fff;text-align:center;padding:90px 0}
+.final h2{margin:0 auto;color:#fff;max-width:22ch}
+.final p{margin:16px auto 0;max-width:52ch;color:#e8ebff}
+.final .btn{margin-top:32px;background:#fff;color:#2a2fd0;box-shadow:0 16px 50px rgba(0,0,0,.3)}
+footer{padding:28px 0 100px;text-align:center;color:var(--muted);font-size:14px}
+
+/* barra fixa no celular */
+.sticky{display:none}
+
+/* entrada única do hero */
+.hero .wrap>*{animation:in .8s both}
+.hero .wrap>*:nth-child(3){animation-delay:.2s}
+@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+@media (max-width:860px){
+  section{padding:64px 0}
+  .hero .wrap{grid-template-columns:1fr;gap:36px}
+  .brand{margin-bottom:6px}
+  .grid,.why-grid{grid-template-columns:1fr}
+  .btn{width:100%}
+  .sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(7,10,31,.92);backdrop-filter:blur(10px);border-top:1px solid rgba(140,160,255,.3)}
+  .sticky .btn{padding:14px;font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span>Arsenal IA</div>
+    <div>
+      <h1>Todas as suas ferramentas de IA, organizadas em um só painel.</h1>
+      <p class="lead" style="margin-top:20px">O Arsenal IA reúne sites, ferramentas, comandos e templates de inteligência artificial para criar imagens, vídeos e áudios e resolver o seu dia a dia, sem perder tempo procurando.</p>
+      <p class="price-line">Acesso por apenas <b>R$ 19,90</b></p>
+      <a class="btn pulse" href="https://pay.kiwify.com.br/T5QMil4" target="_blank" rel="noopener">COMPRAR AGORA</a>
+    </div>
+    <div class="panel" aria-label="Prévia dos 4 módulos do Arsenal IA">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <h3>Arsenal IA · Bem-vindo!</h3>
+      <div class="tiles">
+        <div class="tile"><span>🎨</span>Imagem &amp; Design</div>
+        <div class="tile"><span>🎬</span>Criação e Edição de Vídeo</div>
+        <div class="tile"><span>🎧</span>Criação e Edição de Áudio</div>
+        <div class="tile"><span>⚡</span>Produtividade &amp; Dia a Dia</div>
+      </div>
+      <p class="tri">▶ Abra cada lista e encontre sites, ferramentas, comandos e templates.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="conteudo">
+  <div class="wrap">
+    <h2>O que você encontra no Arsenal IA</h2>
+    <p class="lead">Um painel dividido em 4 módulos principais. Em cada um, você acessa sites, ferramentas, comandos e templates, com listas que se abrem com um clique.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="ic">🎨</div>
+        <h3>Criação de Imagem &amp; Design</h3>
+        <p>Ferramentas, comandos e templates de IA para criar imagens e trabalhar seus designs.</p>
+      </article>
+      <article class="card">
+        <div class="ic">🎬</div>
+        <h3>Criação e Edição de Vídeo</h3>
+        <p>Sites e ferramentas de IA, com comandos e templates, para criar e editar vídeos.</p>
+      </article>
+      <article class="card">
+        <div class="ic">🎧</div>
+        <h3>Criação e Edição de Áudio</h3>
+        <p>Recursos de IA para criar e editar áudio, reunidos em um só lugar.</p>
+      </article>
+      <article class="card">
+        <div class="ic">⚡</div>
+        <h3>Produtividade &amp; Dia a Dia</h3>
+        <p>IA aplicada à rotina, com conteúdos para as áreas abaixo.</p>
+        <ul class="chips"><li>Estudos</li><li>Financeiro</li><li>Mensagens de redes sociais</li><li>Negócios</li><li>Entretenimento</li></ul>
+      </article>
+    </div>
+    <div class="inc">
+      <div>Sites<small>para você acessar direto</small></div>
+      <div>Ferramentas<small>reunidas por área</small></div>
+      <div>Comandos<small>para usar nas IAs</small></div>
+      <div>Templates<small>para ganhar tempo</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="porque">
+  <div class="wrap">
+    <h2>Por que adquirir o Arsenal IA?</h2>
+    <p class="lead">Existem muitas ferramentas de IA espalhadas pela internet. O Arsenal IA coloca o que você precisa em um só lugar.</p>
+    <div class="why-grid">
+      <article>
+        <h3>Tudo em um só painel</h3>
+        <p>Em vez de procurar ferramenta por ferramenta, você abre o painel e escolhe a área que quer usar.</p>
+      </article>
+      <article>
+        <h3>Organizado por objetivo</h3>
+        <p>São 4 módulos: imagem, vídeo, áudio e produtividade. Você vai direto ao que precisa.</p>
+      </article>
+      <article>
+        <h3>Mais do que links</h3>
+        <p>Além dos sites e ferramentas, você encontra comandos e templates para começar a usar mais rápido.</p>
+      </article>
+      <article>
+        <h3>Para o trabalho e para a rotina</h3>
+        <p>O módulo de produtividade cobre estudos, financeiro, mensagens de redes sociais, negócios e entretenimento.</p>
+      </article>
+      <article>
+        <h3>Fácil de navegar</h3>
+        <p>As listas se abrem com um clique no pequeno triângulo ao lado de cada título, e o painel traz um guia rápido de uso.</p>
+      </article>
+      <article>
+        <h3>Sua cópia vitalícia</h3>
+        <p>Você pode duplicar o painel para a sua conta gratuita do Notion e mantê-lo salvo no seu perfil.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <h2>Seu acesso ao Arsenal IA por apenas R$ 19,90</h2>
+    <div class="box">
+      <p class="de">O investimento para ter o Arsenal IA é de apenas</p>
+      <div class="price"><small>R$</small>19,90</div>
+      <ul>
+        <li>Painel Arsenal IA com guia rápido de uso</li>
+        <li>Módulo de Criação de Imagem &amp; Design</li>
+        <li>Módulo de Criação e Edição de Vídeo</li>
+        <li>Módulo de Criação e Edição de Áudio</li>
+        <li>Módulo de Produtividade &amp; Dia a Dia</li>
+        <li>Sites, ferramentas, comandos e templates</li>
+        <li>Cópia vitalícia para salvar no seu Notion</li>
+      </ul>
+      <a class="btn pulse" href="https://pay.kiwify.com.br/T5QMil4" target="_blank" rel="noopener">QUERO ACESSAR AGORA</a>
+      <p class="note">Você finaliza a compra na página de checkout da Kiwify.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>O que é o Arsenal IA?</summary><p>É um painel organizado com sites, ferramentas, comandos e templates de inteligência artificial, dividido em 4 módulos: Criação de Imagem &amp; Design, Criação e Edição de Vídeo, Criação e Edição de Áudio e Produtividade &amp; Dia a Dia.</p></details>
+      <details><summary>O que tem no módulo de Produtividade &amp; Dia a Dia?</summary><p>Ele inclui conteúdos para estudos, financeiro, mensagens de redes sociais, negócios e entretenimento.</p></details>
+      <details><summary>Como abro as listas dentro do painel?</summary><p>Clique no pequeno triângulo (▶) à esquerda do título de cada seção. Clicar apenas no nome não abre a lista. O painel também traz um guia rápido de uso logo na abertura.</p></details>
+      <details><summary>Posso guardar o painel para sempre?</summary><p>Sim. O guia do painel orienta você a clicar em "Duplicar" e entrar na sua conta gratuita do Notion para salvar uma cópia vitalícia no seu perfil.</p></details>
+      <details><summary>Preciso de uma conta no Notion?</summary><p>Para salvar a sua cópia, o painel pede que você entre na sua conta gratuita do Notion.</p></details>
+      <details><summary>Quanto custa e onde finalizo a compra?</summary><p>O Arsenal IA custa R$ 19,90. Ao clicar em qualquer botão de compra, você é levado à página de checkout da Kiwify para concluir o pedido.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Tenha o Arsenal IA em mãos hoje</h2>
+    <p>Imagem, vídeo, áudio e produtividade em um só painel, com sites, ferramentas, comandos e templates. Por apenas R$ 19,90.</p>
+    <a class="btn" href="https://pay.kiwify.com.br/T5QMil4" target="_blank" rel="noopener">QUERO ACESSAR AGORA</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© Arsenal IA. Todos os direitos reservados.</div></footer>
+
+<div class="sticky"><a class="btn" href="https://pay.kiwify.com.br/T5QMil4" target="_blank" rel="noopener">COMPRAR AGORA · R$ 19,90</a></div>
+
+</body>
+</html>
